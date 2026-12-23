@@ -5,17 +5,18 @@ seperti keluaran model atau terjemahan, dan kembali ke gaya penulisnya. Skill in
 bisa dipakai untuk mengaudit berkas yang sudah disunting model lain, misalnya hasil
 suntingan Gemini atau ChatGPT.
 
-Versi saat ini: **1.7.2** (18 November 2026). Riwayat perubahan ada di bagian atas
+Versi saat ini: **1.7.3** (23 Desember 2026). Riwayat perubahan ada di bagian atas
 [`SKILL.md`](SKILL.md).
 
 ## Penting: ini bukan alat untuk lolos detektor AI
 
-Skill ini **tidak** dibuat untuk menyiasati detektor AI seperti GPTZero, dan memang tidak
-akan berhasil untuk itu. Teks yang disunting dengan skill ini **tetap akan terdeteksi
-sebagai tulisan AI**. Pengukuran yang tercatat di `SKILL.md` menunjukkan bahwa semua
-penyetelan gaya otomatis mendarat di skor human sekitar 1 sampai 2 persen pada GPTZero.
-Satu-satunya hal yang terbukti menggeser skor secara berarti adalah suntingan tangan
-penulisnya sendiri.
+Skill ini **tidak** dibuat untuk menyiasati detektor AI seperti GPTZero, dan **tidak
+menjanjikan hasil apa pun** di sana. Pengukuran yang tercatat di `SKILL.md` memperlihatkan
+skor yang tidak stabil. Pada uji 23 Desember 2026, satu naskah yang disunting dengan aturan
+dan register yang sama mendapat skor human 68 persen di Gemini dan 92 persen di ChatGPT, dan
+skor teks yang tidak diubah pun bergeser ketika model detektornya berganti. Suntingan dengan
+skor terbaik justru yang isinya paling banyak bergeser dari naskah asli. Karena itu, jangan
+memakai skor detektor sebagai ukuran mutu suntingan.
 
 Tujuan skill ini adalah membuat teks **lebih luwes dan enak dibaca**: membuang
 nominalisasi yang menumpuk, konektor yang berlebihan, ritme kalimat yang seragam, kalke
