@@ -254,6 +254,12 @@ setelah paragraf yang sudah menjelaskan peluruhan. Kalimat itu menjadi kalimat p
 pada suntingan Gemini 18 November 2026. Begitu pula paragraf kesimpulan yang merangkum
 ulang tantangan dan menambah klaim baru.
 
+Punchline naskah asli yang hanya diperhalus juga termasuk pola ini. *Masa depan energi
+mungkin tidak lagi diukur dalam jam, melainkan dalam dekade* menjadi *Umur pakai energi
+portabel mungkin bergeser dari jam ke dekade* pada suntingan Gemini 23 Desember 2026.
+Kontrasnya hilang, tetapi kiasannya tetap. Nyatakan faktanya secara harfiah atau hapus
+kalimatnya (Langkah 7 SKILL.md).
+
 ### D3. Triplet
 
 Versi Indonesia dari rule of three: *efektif, efisien, dan berkelanjutan*; *cepat, tepat,
@@ -472,6 +478,9 @@ sehingga bentuk butirnya tetap sejajar.
 Hanya *pun* sesudah kata tanya dan nomina yang ditulis terpisah: *apa pun*, *siapa pun*,
 *data ini pun*.
 
+**F11. Langkah prosedur.** Pada SOP, langkah praktikum, instruksi kerja, dan instruksi K3,
+kalimat pendek berderet, pembuka berupa verba perintah yang seragam, dan pengulangan nama
+alat adalah bentuk yang benar. Jangan digabung dan jangan divariasikan (Langkah 5e SKILL.md).
 
 ---
 

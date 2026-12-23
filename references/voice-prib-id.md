@@ -524,6 +524,7 @@ Dicatat agar tidak diulang.
 | Aturan gaya tidak menggerakkan skor detektor | Esai PLTN dengan fakta sama, dengan dan tanpa skill, 26 Oktober 2026 | **Gugur.** AI 89 persen tanpa skill, 32 persen dengan skill |
 | Atribusi ke lembaga atau orang tidak membantu skor | Rincian per kalimat esai FCEV, 26 Oktober 2026 | **Gugur pada tingkat kalimat.** Kalimat ESDM bertanggal satu-satunya *High Human*, kalimat Hary Devianto *Medium*; skor dokumen tetap tidak ditentukan atribusi |
 | Pola terlarang di skill membuat teks terbaca AI | Opini informal penulis tanpa AI dengan *Mari kita*, *Sedangkan*, *yang mana*, 9 kalimat pendek lepas, dan 1 triplet, 31 Oktober 2026 | **Gugur untuk tulisan manusia.** Human 98 persen. Pola itu menjadi tell karena frekuensinya pada keluaran model |
+| Konektor yang jarang membuat teks terbaca AI | Dua teks dengan 0,15 konektor per 100 kata, suntingan Gemini (skill 1.7) dan ChatGPT (1.7.2), dipindai dengan 4.3m, 23 Desember 2026 | **Gugur pada tingkat dokumen.** Human 0 dan 92 persen. Temuan tingkat kalimat di bagian 2.15 tidak berubah |
 
 Catatan penutup detektor, setelah empat belas pengukuran. Pada tujuh pengukuran Agustus
 2026, teks buatan mendarat di 1 sampai 2 persen human apa pun setelan gayanya, tulisan
