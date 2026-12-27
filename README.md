@@ -1,5 +1,7 @@
 # Humanizer Indonesia
 
+> **Terbantu dengan proyek ini?** Dukung pengembangannya di [SociaBuzz](https://sociabuzz.com/adhiprib/tribe).
+
 Skill Claude untuk menyunting teks bahasa Indonesia agar tidak terbaca kaku, tidak terasa
 seperti keluaran model atau terjemahan, dan kembali ke gaya penulisnya. Skill ini juga
 bisa dipakai untuk mengaudit berkas yang sudah disunting model lain, misalnya hasil
